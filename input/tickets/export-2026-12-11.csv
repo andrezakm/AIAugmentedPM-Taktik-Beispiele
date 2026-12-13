@@ -1,0 +1,19 @@
+ID,Titel,Typ,Status,Verantwortlich,Epic,Geändert am,Notiz
+OA-101,Anbindung HR-System: Stammdaten neuer Mitarbeitender lesen,Story,Erledigt,Tom,Anbindung,2026-12-03,
+OA-102,Anbindung HR-System: Abteilung und Führungskraft lesen,Story,Erledigt,Tom,Anbindung,2026-12-05,
+OA-103,Anbindung Intranet: Seiten zu Abläufen indexieren,Story,In Arbeit,Tom,Anbindung,2026-12-10,"Intranet-Export der Nordwerk fehlt noch, Zugang zugesagt für 14.12."
+OA-104,Agent beantwortet Fragen zu Urlaub und Abwesenheit,Story,Erledigt,Aylin,Antworten,2026-12-04,
+OA-105,Agent beantwortet Fragen zu IT-Zugängen,Story,Erledigt,Aylin,Antworten,2026-12-08,
+OA-106,Agent nennt die richtige Ansprechperson pro Thema,Story,In Arbeit,Aylin,Antworten,2026-12-11,"Hängt an OA-102, Daten jetzt da"
+OA-107,Agent verweist bei Unsicherheit an die Personalabteilung,Story,Erledigt,Aylin,Antworten,2026-12-09,
+OA-108,Eval: 120 typische Fragen aus dem letzten Jahrgang,Aufgabe,In Arbeit,Aylin,Qualität,2026-12-11,"Erster Lauf: 71 Prozent ohne Rückfrage beantwortet, Ziel 80"
+OA-109,Begrüßungsnachricht am ersten Arbeitstag,Story,Erledigt,Max,Erlebnis,2026-12-02,
+OA-110,Antworten in einfacher Sprache umschreiben,Story,Erledigt,Max,Erlebnis,2026-12-10,
+OA-111,Feedback-Knopf unter jeder Antwort,Story,Offen,Max,Erlebnis,2026-11-28,
+OA-112,Datenschutz-Folgenabschätzung mit Nordwerk abstimmen,Aufgabe,Blockiert,Sven,Betrieb,2026-12-09,"Datenschutzbeauftragter der Nordwerk erst ab 07.01. erreichbar"
+OA-113,Protokollierung ohne personenbezogene Daten,Story,Erledigt,Sven,Betrieb,2026-12-06,
+OA-114,Lasttest mit 50 gleichzeitigen Nutzern,Aufgabe,Offen,Sven,Betrieb,2026-12-01,
+OA-115,Refactoring Prompt-Bausteine,Technisch,Erledigt,Aylin,Qualität,2026-12-07,
+OA-116,Testabdeckung Anbindung auf 80 Prozent,Technisch,Erledigt,Tom,Anbindung,2026-12-09,
+OA-117,Fehler: Agent antwortet auf Englisch bei englischen Fachbegriffen,Fehler,Erledigt,Aylin,Antworten,2026-12-10,
+OA-118,Schulungsunterlage für die Personalabteilung,Aufgabe,Offen,Lena,Einführung,2026-12-01,
