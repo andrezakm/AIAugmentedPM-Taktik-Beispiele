@@ -10,7 +10,7 @@ Höchstens fünf Punkte. Jeder sagt, was sich für die Nutzer ändert, nicht was
 - Dynamisch: die erledigten Tickets seit dem letzten Release.
 
 **3. Welche Zwischenschritte helfen?**
-Erst filtern, dann übersetzen, dann bündeln. Wer gleich schreibt, bekommt eine umformulierte Ticketliste. Der Übersetzungsschritt ist der Kern: aus „Agent nennt Ansprechperson pro Thema“ wird „Du erfährst direkt, wen du fragen kannst“.
+Erst filtern, dann übersetzen, dann bündeln. Wer gleich schreibt, bekommt eine umformulierte Ticketliste. Der Übersetzungsschritt ist der Kern: aus „Agent nennt Ansprechperson pro Thema“ wird „Sie erfahren direkt, wen Sie fragen können“.
 
 **Und dann prüfen lassen: Looping.**
 Zwei Prüfagenten prüfen den Entwurf: Einer sucht zu jedem Punkt das Ticket, eine liest ihn als neue Mitarbeiterin ohne Technikwissen. Der Skill überarbeitet, bis beide zufrieden sind. So loopt ein Skill, und ihr könnt in der Datei nachlesen, wie das geht. Die Prüfkriterien sind Beispiele, nicht vollständig. Ergänzt sie um das, worauf es euch ankommt.

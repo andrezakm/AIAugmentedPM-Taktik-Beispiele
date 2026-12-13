@@ -7,7 +7,7 @@ Diese Datei ist der persönlichste Teil des Systems. Hier steht, wer was von dir
 | Empfänger | Will wissen | Länge | Ton |
 |---|---|---|---|
 | Team | Was ist fertig, was hängt, wer braucht was von wem | Stichpunkte, so lang wie nötig | locker, direkt |
-| Kundin (Jana Wolff) | Hält der Pilotstart? Was muss die Personalabteilung tun? | höchstens 8 Sätze | freundlich, ohne Technik, Anrede „Sie“, keine Ampel |
+| Kundin (Jana Wolff) | Hält der Pilotstart? Was muss die Personalabteilung tun? | kurz: höchstens 10 kurze Sätze oder Stichpunkte, Anrede und Gruß nicht mitgezählt | freundlich, ohne Technik, Anrede „Sie“, keine Ampel |
 | Geschäftsführung | Ampel, Risiko, Entscheidung nötig? | Ampel plus höchstens 5 Zeilen | knapp, Zahlen vor Adjektiven |
 
 Absender: Lena Brandt. Anrede Team und Geschäftsführung: du.

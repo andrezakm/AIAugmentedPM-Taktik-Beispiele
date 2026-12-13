@@ -1,19 +1,323 @@
-ID,Titel,Typ,Status,Verantwortlich,Epic,Geändert am,Notiz
-OA-101,Anbindung HR-System: Stammdaten neuer Mitarbeitender lesen,Story,Erledigt,Tom,Anbindung,2026-12-03,
-OA-102,Anbindung HR-System: Abteilung und Führungskraft lesen,Story,Erledigt,Tom,Anbindung,2026-12-05,
-OA-103,Anbindung Intranet: Seiten zu Abläufen indexieren,Story,In Arbeit,Tom,Anbindung,2026-12-10,"Intranet-Export der Nordwerk fehlt noch, Zugang zugesagt für 14.12."
-OA-104,Agent beantwortet Fragen zu Urlaub und Abwesenheit,Story,Erledigt,Aylin,Antworten,2026-12-04,
-OA-105,Agent beantwortet Fragen zu IT-Zugängen,Story,Erledigt,Aylin,Antworten,2026-12-08,
-OA-106,Agent nennt die richtige Ansprechperson pro Thema,Story,In Arbeit,Aylin,Antworten,2026-12-11,"Hängt an OA-102, Daten jetzt da"
-OA-107,Agent verweist bei Unsicherheit an die Personalabteilung,Story,Erledigt,Aylin,Antworten,2026-12-09,
-OA-108,Eval: 120 typische Fragen aus dem letzten Jahrgang,Aufgabe,In Arbeit,Aylin,Qualität,2026-12-11,"Erster Lauf: 71 Prozent ohne Rückfrage beantwortet, Ziel 80"
-OA-109,Begrüßungsnachricht am ersten Arbeitstag,Story,Erledigt,Max,Erlebnis,2026-12-02,
-OA-110,Antworten in einfacher Sprache umschreiben,Story,Erledigt,Max,Erlebnis,2026-12-10,
-OA-111,Feedback-Knopf unter jeder Antwort,Story,Offen,Max,Erlebnis,2026-11-28,
-OA-112,Datenschutz-Folgenabschätzung mit Nordwerk abstimmen,Aufgabe,Blockiert,Sven,Betrieb,2026-12-09,"Datenschutzbeauftragter der Nordwerk erst ab 07.01. erreichbar"
-OA-113,Protokollierung ohne personenbezogene Daten,Story,Erledigt,Sven,Betrieb,2026-12-06,
-OA-114,Lasttest mit 50 gleichzeitigen Nutzern,Aufgabe,Offen,Sven,Betrieb,2026-12-01,
-OA-115,Refactoring Prompt-Bausteine,Technisch,Erledigt,Aylin,Qualität,2026-12-07,
-OA-116,Testabdeckung Anbindung auf 80 Prozent,Technisch,Erledigt,Tom,Anbindung,2026-12-09,
-OA-117,Fehler: Agent antwortet auf Englisch bei englischen Fachbegriffen,Fehler,Erledigt,Aylin,Antworten,2026-12-10,
-OA-118,Schulungsunterlage für die Personalabteilung,Aufgabe,Offen,Lena,Einführung,2026-12-01,
+ID,Titel,Typ,Status,Verantwortlich,Epic,Geändert am,Notiz,Priorität,Story Points,Sprint,Erstellt am,Erledigt am,Lösung,Übergeordnet,Labels,Erstellt von,Kommentare
+OA-153,Tech-Debt: Versionierung der Prompt-Bausteine,Technisch,Offen,Aylin,Qualität,2026-12-11,,Niedrig,3,,2026-12-11,,,,tech-debt,Aylin Demir,
+OA-152,"Agent beantwortet Fragen zu Zusatzleistungen (Dienstrad, Altersvorsorge)",Story,Offen,,Antworten,2026-12-11,,Niedrig,,,2026-12-11,,,,später,Lena Brandt,
+OA-151,Retro Sprint 5,Aufgabe,Offen,Lena,Orga,2026-12-11,,Niedrig,,OA Sprint 5,2026-12-11,,,,orga;meeting,Lena Brandt,
+OA-150,Eval: zweiter Lauf nach Intranet-Import,Aufgabe,Offen,Aylin,Qualität,2026-12-11,wartet auf OA-103,Hoch,3,OA Sprint 6,2026-12-11,,,,eval,Aylin Demir,
+OA-149,Liste der nicht beantworteten Eval-Fragen an Jana schicken,Aufgabe,Offen,Aylin,Qualität,2026-12-11,,Mittel,,,2026-12-11,,,,eval;nordwerk,Lena Brandt,
+OA-148,Fehler: Antwort bricht bei sehr langen Fragen ab,Fehler,Erledigt,Tom,Antworten,2026-12-11,,Mittel,1,OA Sprint 5,2026-12-10,2026-12-11,Fertig,,,Aylin Demir,"11.12.2026 12:10 Tom Reiter:
+Längenbegrenzung der Eingabe angepasst. Nur intern aufgefallen."
+OA-136,Sprint Review Sprint 5 vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-12-11,,Mittel,,OA Sprint 5,2026-12-07,2026-12-11,Fertig,,orga;meeting,Lena Brandt,
+OA-108,Eval: 120 typische Fragen aus dem letzten Jahrgang,Aufgabe,In Arbeit,Aylin,Qualität,2026-12-11,"Erster Lauf: 71 Prozent ohne Rückfrage beantwortet, Ziel 80",Höchste,5,OA Sprint 4; OA Sprint 5,2026-11-17,,,,eval,Lena Brandt,"23.11.2026 11:50 Aylin Demir:
+Fragenset steht: 120 Fragen, siehe OA-083.
+
+04.12.2026 18:05 Aylin Demir:
+Erster Lauf: 85 von 120 ohne Rückfrage beantwortet = 71 Prozent. Ziel 80. Auswertung: https://wiki.neoemployee.example/oa/eval/lauf-1
+Lücken vor allem bei Abläufen, die nur im Intranet stehen (Dienstreise buchen, Arbeitsmittel bestellen, Parkausweis).
+
+11.12.2026 09:30 Aylin Demir:
+Die 35 nicht beantworteten Fragen kategorisiert: 21 Intranet-Abläufe, 8 Ansprechperson (OA-106), 6 sonstige. Zweiter Lauf erst nach dem Intranet-Import, siehe OA-150."
+OA-106,Agent nennt die richtige Ansprechperson pro Thema,Story,In Arbeit,Aylin,Antworten,2026-12-11,"Hängt an OA-102, Daten jetzt da",Hoch,5,OA Sprint 5,2026-11-17,,,,nordwerk;hr-system,Lena Brandt,"05.12.2026 11:32 Tom Reiter:
+@Aylin Daten aus OA-102 sind da.
+
+11.12.2026 10:15 Aylin Demir:
+Zuordnung Thema -> Ansprechperson in Arbeit. Für Themen ohne Bezug zur Führungskraft: Sammelpostfach, siehe OA-145."
+KL-217,Sprint Review KL vorbereiten,Aufgabe,Offen,Petra,Orga,2026-12-10,,Mittel,,KL Sprint 10,2026-12-10,,,,pilot;klarfeld,Petra Lorenz,
+OA-147,Spike: Speicherdauer der Gesprächsverläufe,Spike,Offen,Sven,Betrieb,2026-12-10,"Offene Frage aus Call 10.12., mit DSFA klären",Mittel,,,2026-12-10,,,,datenschutz,Sven Ott,
+OA-146,Testzugänge für zwei Personen der Personalabteilung,Aufgabe,Offen,,Einführung,2026-12-10,"bis 17.12., nur Testdaten",Hoch,,OA Sprint 6,2026-12-10,,,,nordwerk;einführung,Lena Brandt,"10.12.2026 15:35 Lena Brandt:
+Aus dem Call. Namen: Frau Berger und Herr Lindner. @Tom @Sven wer von euch übernimmt?"
+OA-145,Verweis auf Sammelpostfach onboarding@nordwerk.example umstellen,Story,Offen,Aylin,Antworten,2026-12-10,,Hoch,1,OA Sprint 6,2026-12-10,,,,nordwerk,Lena Brandt,"10.12.2026 15:30 Lena Brandt:
+Aus der Abstimmung 10.12.: Der Agent verweist bei Unsicherheit auf das Sammelpostfach, nicht auf eine Person (Frau Berger war kurz im Gespräch, dann verworfen)."
+OA-140,Abstimmung Nordwerk 10.12. vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-12-10,,Mittel,,OA Sprint 5,2026-12-08,2026-12-10,Fertig,,orga;meeting;nordwerk,Lena Brandt,"08.12.2026 12:00 Lena Brandt:
+Themen: Pilotstart, Folgenabschätzung (DSB abwesend?), an wen verweist der Agent, Nutzung vor dem ersten Arbeitstag, Schulung."
+OA-139,Agent beantwortet Fragen zu Dienstreisen und Reisekosten,Story,In Review,Aylin,Antworten,2026-12-10,,Hoch,5,OA Sprint 5,2026-12-08,,,,nordwerk;intranet,Lena Brandt,"10.12.2026 17:40 Aylin Demir:
+Reisekostenrichtlinie ist drin. Der Buchungsablauf steht nur im Intranet, wartet auf OA-103. @Lena bitte prüfen, ob wir das so teilweise abnehmen."
+OA-135,Fehler: Agent nennt veraltete Kantinen-Öffnungszeiten,Fehler,In Arbeit,Max,Antworten,2026-12-10,,Mittel,1,OA Sprint 5,2026-12-08,,,,,Max Huber,"08.12.2026 09:20 Max Huber:
+Aus OA-121. Willkommensmappe von 2025. @Lena bitte bei Jana die aktuelle Version anfragen.
+
+10.12.2026 15:25 Lena Brandt:
+Im Call angesprochen, Jana schaut, ob es eine neue Mappe gibt."
+OA-130,Quellenlink unter Antworten zu Abläufen,Story,Erledigt,Max,Erlebnis,2026-12-10,,Mittel,3,OA Sprint 5,2026-12-01,2026-12-10,Fertig,,design;intranet,Lena Brandt,"10.12.2026 13:30 Max Huber:
+Komponente fertig und getestet. Zeigt erst Links an, wenn die Intranet-Seiten indexiert sind (OA-103). Bis dahin unsichtbar."
+OA-117,Fehler: Agent antwortet auf Englisch bei englischen Fachbegriffen,Fehler,Erledigt,Aylin,Antworten,2026-12-10,,Hoch,2,OA Sprint 5,2026-11-23,2026-12-10,Fertig,,,Max Huber,"23.11.2026 15:22 Max Huber:
+Interner Test: Frage „Wie beantrage ich Remote Work?“ -> Antwort komplett auf Englisch.
+
+10.12.2026 10:05 Aylin Demir:
+Behoben: Antwortsprache fest auf Deutsch, Fachbegriffe bleiben im Original."
+OA-110,Antworten in einfacher Sprache umschreiben,Story,Erledigt,Max,Erlebnis,2026-12-10,,Mittel,5,OA Sprint 5,2026-11-18,2026-12-10,Fertig,,design,Max Huber,"10.12.2026 11:40 Max Huber:
+Alle Antwortbausteine umgeschrieben und gegengelesen (OA-142)."
+OA-103,Anbindung Intranet: Seiten zu Abläufen indexieren,Story,In Arbeit,Tom,Anbindung,2026-12-10,"Intranet-Export der Nordwerk fehlt noch, Zugang zugesagt für 14.12.",Höchste,8,OA Sprint 4; OA Sprint 5,2026-11-16,,,,nordwerk;intranet,Lena Brandt,"17.11.2026 09:15 Lena Brandt:
+Mail von Jana:
+
+> Von: Wolff, Jana <jana.wolff@nordwerk.example>
+> Gesendet: Dienstag, 17. November 2026 08:52
+> Betreff: AW: Intranet-Export
+>
+> Hallo Lena, ich habe das an unsere IT weitergegeben. Die brauchen erfahrungsgemäß etwas. Ich melde mich.
+> Gruß Jana
+
+24.11.2026 13:02 Tom Reiter:
+Noch nichts da. Ohne Export kann ich nicht indexieren. Crawler ist ja raus (OA-027).
+
+02.12.2026 08:47 Tom Reiter:
+@Lena kannst du bei Jana nachhaken? Wird langsam eng.
+
+10.12.2026 15:20 Lena Brandt:
+Aus der Abstimmung heute: Zugang zugesagt für Mo 14.12. Jana fragt heute noch mal bei ihrer IT nach."
+KL-211,Retoure anmelden,Story,In Arbeit,Jonas,Retouren,2026-12-09,,Mittel,5,KL Sprint 10,2026-12-01,,,,pilot;klarfeld,Petra Lorenz,
+OA-144,Feedback Jana einarbeiten,Aufgabe,Offen,,,2026-12-09,tbd,Mittel,,,2026-12-09,,,,,Aylin Demir,
+OA-143,Intranet-Seiten indexieren,Story,Verworfen,Max,Anbindung,2026-12-09,Duplikat von OA-103,Mittel,,,2026-12-09,,Duplikat,,,Max Huber,
+OA-142,Textbausteine einfache Sprache gegenlesen lassen,Unteraufgabe,Erledigt,Max,Erlebnis,2026-12-09,,Mittel,,OA Sprint 5,2026-12-08,2026-12-09,Fertig,OA-110,,Max Huber,
+OA-119,"Agent beantwortet Fragen zu Arbeitszeit, Gleitzeit und Zeiterfassung",Story,Erledigt,Aylin,Antworten,2026-12-09,,Hoch,5,OA Sprint 5,2026-11-25,2026-12-09,Fertig,,nordwerk,Lena Brandt,"25.11.2026 09:30 Lena Brandt:
+Kam in der Demo und im Jour fixe mehrfach. Quelle: Betriebsvereinbarung Arbeitszeit (PDF von Jana).
+
+09.12.2026 14:40 Aylin Demir:
+Fertig: Kernzeit, Gleitzeitkonto, Zeiterfassung am Terminal und im Personalportal. Schichtbetrieb (Werk 2) bewusst nicht drin, da verweist der Agent an die Personalabteilung."
+OA-116,Testabdeckung Anbindung auf 80 Prozent,Technisch,Erledigt,Tom,Anbindung,2026-12-09,,Mittel,3,OA Sprint 4; OA Sprint 5,2026-11-20,2026-12-09,Fertig,,tech,Tom Reiter,"26.11.2026 17:40 Tom Reiter:
+Aktuell 64 Prozent.
+
+09.12.2026 12:00 Tom Reiter:
+81 Prozent. Erledigt."
+OA-112,Datenschutz-Folgenabschätzung mit Nordwerk abstimmen,Aufgabe,Blockiert,Sven,Betrieb,2026-12-09,Datenschutzbeauftragter der Nordwerk erst ab 07.01. erreichbar,Höchste,5,OA Sprint 4; OA Sprint 5,2026-11-16,,,,datenschutz;nordwerk,Sven Ott,"25.11.2026 14:30 Sven Ott:
+Entwurf über Jana an den Datenschutzbeauftragten der Nordwerk geschickt.
+
+03.12.2026 09:05 Sven Ott:
+Automatische Abwesenheitsnotiz vom Datenschutzbeauftragten, ohne Rückkehrdatum und ohne Vertretung. @Lena bitte bei Jana fragen.
+
+09.12.2026 16:45 Sven Ott:
+Bestätigt: Datenschutzbeauftragter erst ab 07.01. erreichbar. Auf Blockiert gesetzt. Für den Pilotstart am 12.01. sehr knapp."
+OA-107,Agent verweist bei Unsicherheit an die Personalabteilung,Story,Erledigt,Aylin,Antworten,2026-12-09,,Hoch,3,OA Sprint 4; OA Sprint 5,2026-11-17,2026-12-09,Fertig,,nordwerk,Lena Brandt,"27.11.2026 14:10 Aylin Demir:
+Schwelle für „unsicher“ definiert, siehe Wiki.
+
+09.12.2026 17:20 Aylin Demir:
+Fertig. Der Verweistext nennt vorerst allgemein „die Personalabteilung“. Konkrete Adresse nach der Abstimmung mit Jana am 10.12."
+KL-208,Sendungsstatus per Sendungsnummer abfragen,Story,Erledigt,Jonas,Sendungen,2026-12-08,,Hoch,5,KL Sprint 9; KL Sprint 10,2026-11-23,2026-12-08,Fertig,,pilot;klarfeld,Petra Lorenz,"08.12.2026 14:00 Jonas Albrecht:
+Live bei Klarfeld seit heute. RÃ¼ckmeldungen bitte an Petra."
+OA-141,Darstellung auf kleinen Bildschirmen testen,Unteraufgabe,Erledigt,Max,Erlebnis,2026-12-08,,Mittel,,OA Sprint 5,2026-12-08,2026-12-08,Fertig,OA-123,,Max Huber,
+OA-138,Zugänge Personalabteilung,Aufgabe,Offen,,Einführung,2026-12-08,,Mittel,,,2026-12-08,,,,,Sven Ott,
+OA-133,Monitoring-Dashboard Antwortzeiten,Technisch,Erledigt,Sven,Betrieb,2026-12-08,,Mittel,3,OA Sprint 5,2026-12-02,2026-12-08,Fertig,,tech,Sven Ott,
+OA-123,Agent auf dem Smartphone nutzbar (mobile Ansicht),Story,Erledigt,Max,Erlebnis,2026-12-08,,Hoch,5,OA Sprint 5,2026-11-27,2026-12-08,Fertig,,design,Lena Brandt,"27.11.2026 11:15 Lena Brandt:
+Aus den Interviews: Viele Neue in der Produktion haben am Arbeitsplatz keinen eigenen Rechner.
+
+08.12.2026 17:05 Max Huber:
+Fertig, auf gängigen Smartphones getestet (OA-141)."
+OA-105,Agent beantwortet Fragen zu IT-Zugängen,Story,Erledigt,Aylin,Antworten,2026-12-08,,Hoch,3,OA Sprint 5,2026-11-16,2026-12-08,Fertig,,nordwerk,Lena Brandt,"08.12.2026 15:55 Aylin Demir:
+Fertig: Laptop-Ausgabe, Passwort zurücksetzen, WLAN, Drucker. Bestellung weiterer Geräte läuft über ein Intranet-Formular, das kommt erst mit OA-103."
+KL-215,Rechnungskopie anfordern,Story,Offen,,Rechnungen,2026-12-07,,Niedrig,,,2026-12-07,,,,pilot;klarfeld,Petra Lorenz,
+OA-137,Sprint Planning Sprint 6,Aufgabe,Offen,Lena,Orga,2026-12-07,,Mittel,,OA Sprint 6,2026-12-07,,,,orga;meeting,Lena Brandt,
+OA-134,Modellversion aktualisieren,Technisch,Erledigt,Aylin,Qualität,2026-12-07,,Mittel,2,OA Sprint 5,2026-12-03,2026-12-07,Fertig,,tech,Aylin Demir,"07.12.2026 15:00 Aylin Demir:
+Neue Version läuft auf Staging. Stichprobe mit 30 Fragen: keine Verschlechterung. Der erste Eval-Lauf (OA-108) lief noch mit der alten Version."
+OA-121,"Agent beantwortet Fragen zum ersten Arbeitstag (Anfahrt, Parken, Werksausweis, Kantine)",Story,Erledigt,Max,Antworten,2026-12-07,,Hoch,3,OA Sprint 5,2026-11-26,2026-12-07,Fertig,,nordwerk,Lena Brandt,"26.11.2026 15:30 Lena Brandt:
+Aus der Journey (OA-013). Quelle: Willkommensmappe, kommt von Jana.
+
+07.12.2026 16:50 Max Huber:
+Fertig. Achtung: Die Willkommensmappe ist von 2025, Kantinenzeiten evtl. veraltet. @Lena bitte bei Jana nach der aktuellen Version fragen."
+OA-115,Refactoring Prompt-Bausteine,Technisch,Erledigt,Aylin,Qualität,2026-12-07,,Niedrig,3,OA Sprint 5,2026-11-20,2026-12-07,Fertig,,tech-debt,Aylin Demir,
+OA-113,Protokollierung ohne personenbezogene Daten,Story,Erledigt,Sven,Betrieb,2026-12-06,,Mittel,3,OA Sprint 4; OA Sprint 5,2026-11-18,2026-12-06,Fertig,,datenschutz;tech,Sven Ott,"24.11.2026 10:30 Sven Ott:
+Angefangen.
+
+06.12.2026 19:12 Sven Ott:
+Keine Namen und keine Personalnummern mehr in den Protokollen. Geprüft."
+OA-102,Anbindung HR-System: Abteilung und Führungskraft lesen,Story,Erledigt,Tom,Anbindung,2026-12-05,,Hoch,3,OA Sprint 5,2026-11-16,2026-12-05,Fertig,,nordwerk;hr-system,Lena Brandt,"01.12.2026 09:40 Tom Reiter:
+Fange an.
+
+05.12.2026 11:30 Tom Reiter:
+Abteilung und Führungskraft kommen an. Bei 3 Testdatensätzen (Azubis) ist keine Führungskraft hinterlegt, laut Nordwerk-IT normal. @Aylin für OA-106 relevant."
+OA-128,Agent beantwortet Fragen zu Urlaubsanträgen,Story,Erledigt,Aylin,Antworten,2026-12-04,"Duplikat von OA-104, versehentlich auf Erledigt gesetzt",Mittel,,OA Sprint 5,2026-12-01,2026-12-04,Duplikat,,,Max Huber,
+OA-126,Agent erklÃ¤rt Nordwerk-AbkÃ¼rzungen (Glossar),Story,Erledigt,Aylin,Antworten,2026-12-04,,Mittel,2,OA Sprint 5,2026-12-01,2026-12-04,Fertig,,nordwerk,Lena Brandt,"04.12.2026 11:00 Aylin Demir:
+Glossar mit 140 Begriffen drin (BV, MAG, ZE-Terminal …)."
+OA-124,Spike: Anmeldung mit Nordwerk-Konto (Single Sign-On),Spike,Erledigt,Tom,Anbindung,2026-12-04,,Mittel,3,OA Sprint 5,2026-11-30,2026-12-04,Fertig,,tech,Tom Reiter,"04.12.2026 13:20 Tom Reiter:
+Ergebnis: Single Sign-On geht, aber nicht vor dem Pilot (Nordwerk-IT braucht Vorlauf). Für den Pilot: Anmeldung per Link an die dienstliche Mailadresse. Heißt auch: ohne dienstliche Mailadresse kein Zugang. @Lena relevant für die Frage „vor dem ersten Arbeitstag“."
+OA-104,Agent beantwortet Fragen zu Urlaub und Abwesenheit,Story,Erledigt,Aylin,Antworten,2026-12-04,,Hoch,3,OA Sprint 4; OA Sprint 5,2026-11-16,2026-12-04,Fertig,,nordwerk,Lena Brandt,"25.11.2026 10:00 Aylin Demir:
+Angefangen. Quelle: Urlaubsrichtlinie (OA-081).
+
+04.12.2026 16:12 Aylin Demir:
+Fertig: Urlaubsanspruch, Antrag im Personalportal, Resturlaub, Krankheit während des Urlaubs."
+KL-212,Fehler: Agent nennt falsche Hotline-Nummer,Fehler,Erledigt,Petra,Kanäle,2026-12-03,,Höchste,1,KL Sprint 10,2026-11-30,2026-12-03,Fertig,,pilot;klarfeld,Jonas Albrecht,
+OA-131,Fehler: Begrüßung zeigt Vornamen doppelt bei Doppelnamen,Fehler,Erledigt,Max,Erlebnis,2026-12-03,,Niedrig,1,OA Sprint 5,2026-12-02,2026-12-03,Fertig,,,Max Huber,"02.12.2026 10:15 Max Huber:
+Interner Test mit Testdatensatz „Anna-Lena Meyer-Schulz“: „Hallo Anna-Lena Anna-Lena“."
+OA-120,Betriebsvereinbarung Arbeitszeit aufbereiten,Unteraufgabe,Erledigt,Aylin,Antworten,2026-12-03,,Mittel,,OA Sprint 5,2026-11-25,2026-12-03,Fertig,OA-119,,Aylin Demir,
+OA-101,Anbindung HR-System: Stammdaten neuer Mitarbeitender lesen,Story,Erledigt,Tom,Anbindung,2026-12-03,,Hoch,5,OA Sprint 4; OA Sprint 5,2026-11-16,2026-12-03,Fertig,,nordwerk;hr-system,Lena Brandt,"18.11.2026 10:20 Tom Reiter:
+API-Doku der Nordwerk-IT liegt im Wiki: https://wiki.neoemployee.example/nordwerk/hr-api
+
+26.11.2026 16:05 Tom Reiter:
+Testsystem mit Testdatensätzen läuft. Echtdaten erst nach Freigabe.
+
+03.12.2026 14:48 Tom Reiter:
+Stammdaten (Name, Eintrittsdatum, Standort) kommen an. Erledigt."
+OA-038,Agent beantwortet Fragen zur Gehaltsabrechnung,Story,Erledigt,Aylin,Antworten,2026-12-03,,Hoch,5,OA Sprint 3; OA Sprint 4,2026-10-20,2026-11-26,Fertig,,nordwerk,Lena Brandt,"26.11.2026 17:15 Aylin Demir:
+Fertig. Abrechnungstermin und Ansprechstelle Entgeltabrechnung sind drin.
+
+03.12.2026 09:12 Lena Brandt:
+@Aylin Jana fragt, ob der Hinweis zur ersten Abrechnung (Abschlag im ersten Monat) drin ist?
+
+03.12.2026 10:40 Aylin Demir:
+Ja, ist drin. Keine Änderung nötig."
+OA-132,Daumen hoch/runter unter Antworten,Story,Verworfen,Max,Erlebnis,2026-12-02,Duplikat von OA-111,Mittel,,,2026-12-02,,Duplikat,,,Aylin Demir,
+OA-129,Staging-Deployment automatisieren,Technisch,Erledigt,Tom,Betrieb,2026-12-02,,Mittel,3,OA Sprint 5,2026-12-01,2026-12-02,Fertig,,tech,Tom Reiter,
+OA-127,Glossar von Jana (Excel) bereinigen,Unteraufgabe,Erledigt,Max,Antworten,2026-12-02,,Mittel,,OA Sprint 5,2026-12-01,2026-12-02,Fertig,OA-126,,Aylin Demir,"02.12.2026 17:45 Max Huber:
+Doppelte EintrÃ¤ge entfernt, @Aylin bitte prÃ¼fen."
+OA-109,Begrüßungsnachricht am ersten Arbeitstag,Story,Erledigt,Max,Erlebnis,2026-12-02,,Mittel,2,OA Sprint 4; OA Sprint 5,2026-11-18,2026-12-02,Fertig,,design,Max Huber,"26.11.2026 15:00 Max Huber:
+Im Review. @Lena bitte prüfen.
+
+02.12.2026 09:10 Lena Brandt:
+Passt, abgenommen."
+OA-125,Sprint Planning Sprint 5,Aufgabe,Erledigt,Lena,Orga,2026-12-01,,Mittel,,OA Sprint 5,2026-11-30,2026-12-01,Fertig,,orga;meeting,Lena Brandt,
+OA-118,Schulungsunterlage für die Personalabteilung,Aufgabe,Offen,Lena,Einführung,2026-12-01,,Hoch,3,OA Sprint 5,2026-11-24,,,,nordwerk;einführung,Lena Brandt,"01.12.2026 10:35 Lena Brandt:
+Übernehme ich. Termin mit Jana klären."
+OA-114,Lasttest mit 50 gleichzeitigen Nutzern,Aufgabe,Offen,Sven,Betrieb,2026-12-01,,Mittel,3,OA Sprint 5,2026-11-18,,,,tech,Sven Ott,"01.12.2026 10:30 Lena Brandt:
+In Sprint 5 gezogen. @Sven Prio?"
+OA-111,Feedback-Knopf unter jeder Antwort,Story,Offen,Max,Erlebnis,2026-11-28,,Mittel,3,OA Sprint 4,2026-11-18,,,,design,Max Huber,"19.11.2026 12:00 Max Huber:
+Entwurf im Wiki: https://wiki.neoemployee.example/oa/design/feedback
+
+28.11.2026 00:05 Automatisierung:
+Sprint „OA Sprint 4“ abgeschlossen. Vorgang nicht erledigt und in den Backlog verschoben."
+OA-122,Fragen zu Arbeitszeiten beantworten,Story,Verworfen,,Antworten,2026-11-27,Duplikat von OA-119,Mittel,,,2026-11-26,,Duplikat,,,Max Huber,"27.11.2026 08:40 Lena Brandt:
+Duplikat, siehe OA-119."
+OA-091,Retro Sprint 4,Aufgabe,Erledigt,Lena,Orga,2026-11-27,,Niedrig,,OA Sprint 4,2026-11-16,2026-11-27,Fertig,,orga;meeting,Lena Brandt,
+OA-090,Sprint Review Sprint 4 vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-11-27,,Mittel,,OA Sprint 4,2026-11-16,2026-11-27,Fertig,,orga;meeting,Lena Brandt,
+OA-092,Jour fixe 26.11. vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-11-26,,Mittel,,OA Sprint 4,2026-11-16,2026-11-26,Fertig,,orga;meeting;nordwerk,Lena Brandt,
+KL-204,Agent beantwortet Fragen zur Lieferzeit,Story,Erledigt,Jonas,Sendungen,2026-11-25,,Hoch,3,KL Sprint 9,2026-11-12,2026-11-25,Fertig,,pilot;klarfeld,Petra Lorenz,
+OA-088,Löschkonzept Testdaten,Technisch,Erledigt,Sven,Betrieb,2026-11-24,,Mittel,2,OA Sprint 4,2026-11-16,2026-11-24,Fertig,,datenschutz;tech,Sven Ott,
+OA-080,Wissensbasis: Dokumente der Personalabteilung einlesen,Story,Erledigt,Tom,Anbindung,2026-11-24,,Hoch,5,OA Sprint 4,2026-11-13,2026-11-24,Fertig,,nordwerk,Lena Brandt,"24.11.2026 17:30 Tom Reiter:
+Handbuch Personal, Urlaubsrichtlinie und IT-Richtlinie eingelesen. Intranet separat, siehe OA-103."
+OA-083,Eval-Fragen bereinigen und anonymisieren,Aufgabe,Erledigt,Aylin,Qualität,2026-11-23,,Hoch,3,OA Sprint 4,2026-11-13,2026-11-23,Fertig,,eval,Aylin Demir,"23.11.2026 11:45 Aylin Demir:
+Aus den ca. 200 Rohfragen (OA-004) sind 120 bereinigte Fragen geworden. Doppelte raus, Namen raus."
+OA-082,IT-Richtlinie aufbereiten,Unteraufgabe,Erledigt,Tom,Anbindung,2026-11-23,,Mittel,,OA Sprint 4,2026-11-13,2026-11-23,Fertig,OA-080,,Tom Reiter,
+KL-199,Spike: Telefonie-Anbindung Kundenservice,Spike,Erledigt,Petra,Kanäle,2026-11-20,,Mittel,3,KL Sprint 9,2026-11-09,2026-11-20,Fertig,,pilot;klarfeld,Petra Lorenz,
+OA-087,Handbuch Personal aufbereiten,Unteraufgabe,Erledigt,Tom,Anbindung,2026-11-20,,Mittel,,OA Sprint 4,2026-11-16,2026-11-20,Fertig,OA-080,,Tom Reiter,
+OA-079,Monitoring: Fehlerrate und Antwortzeit (Grundlage),Technisch,Erledigt,Sven,Betrieb,2026-11-20,,Mittel,3,OA Sprint 4,2026-11-12,2026-11-20,Fertig,,tech,Sven Ott,
+OA-086,Fehler: Sitzung läuft nach 5 Minuten ab,Fehler,Erledigt,Tom,Betrieb,2026-11-19,,Mittel,1,OA Sprint 4,2026-11-16,2026-11-19,Fertig,,,Max Huber,
+OA-053,Bewertungsraster Eval mit Personalabteilung abstimmen,Aufgabe,Erledigt,Aylin,Qualität,2026-11-19,,Mittel,2,OA Sprint 3; OA Sprint 4,2026-11-03,2026-11-19,Fertig,,eval;nordwerk,Aylin Demir,"19.11.2026 10:10 Aylin Demir:
+Raster mit Jana abgestimmt. @Lena bitte prüfen, ob das so ins Wiki darf (ist Nordwerk-intern?)."
+OA-093,Fehler: Zeilenumbrüche fehlen in Antworten,Fehler,Erledigt,Max,Erlebnis,2026-11-18,ZeilenumbrÃ¼che im Chatfenster,Niedrig,1,OA Sprint 4,2026-11-16,2026-11-18,Fertig,,,Max Huber,
+OA-081,Urlaubsrichtlinie aufbereiten,Unteraufgabe,Erledigt,Tom,Anbindung,2026-11-18,,Mittel,,OA Sprint 4,2026-11-13,2026-11-18,Fertig,OA-080,,Tom Reiter,
+OA-056,Styleguide einfache Sprache,Aufgabe,Erledigt,Max,Erlebnis,2026-11-18,,Mittel,3,OA Sprint 3; OA Sprint 4,2026-11-04,2026-11-18,Fertig,,design,Max Huber,
+OA-078,Fehler: Antworten enthalten Formatierungs-Sternchen,Fehler,Erledigt,Max,Erlebnis,2026-11-17,,Niedrig,1,OA Sprint 4,2026-11-12,2026-11-17,Fertig,,,Max Huber,
+OA-084,Risikoliste Pilot anlegen,Aufgabe,Erledigt,Lena,Orga,2026-11-16,,Mittel,,OA Sprint 4,2026-11-13,2026-11-16,Fertig,,orga,Lena Brandt,"16.11.2026 17:50 Lena Brandt:
+Größte Risiken: Intranet-Export, Freigabe Folgenabschätzung, Eval-Ziel 80 Prozent. Liste: https://wiki.neoemployee.example/oa/risiken"
+OA-077,Pilot-Schulung,Aufgabe,Verworfen,,Einführung,2026-11-16,später neu anlegen,Mittel,,,2026-11-12,,Wird nicht umgesetzt,,,Lena Brandt,
+OA-076,Intranet anbinden,Story,Verworfen,Tom,Anbindung,2026-11-16,ersetzt durch OA-103,Mittel,,,2026-11-12,,Wird nicht umgesetzt,,,Lena Brandt,
+OA-075,HR-Anbindung,Story,Verworfen,Tom,Anbindung,2026-11-16,aufgeteilt in OA-101 und OA-102,Mittel,,,2026-11-12,,Wird nicht umgesetzt,,,Lena Brandt,
+OA-074,Agent: IT-Fragen,Story,Verworfen,Aylin,Antworten,2026-11-16,ersetzt durch OA-105,Mittel,,,2026-11-12,,Wird nicht umgesetzt,,,Lena Brandt,
+OA-073,Agent: Fragen zu Urlaub,Story,Verworfen,Aylin,Antworten,2026-11-16,ersetzt durch OA-104,Mittel,,,2026-11-12,,Wird nicht umgesetzt,,,Lena Brandt,
+OA-072,Backlog-Refinement: Pilot-Scope schneiden,Aufgabe,Erledigt,Lena,Orga,2026-11-16,,Hoch,,OA Sprint 4,2026-11-12,2026-11-16,Fertig,,orga,Lena Brandt,"16.11.2026 18:02 Lena Brandt:
+Pilot-Scope steht, neue Stories ab OA-101 (Epics Anbindung, Antworten, Erlebnis, Qualität, Betrieb, Einführung). Erster Schnitt OA-073 bis OA-077 verworfen. Übersicht: https://wiki.neoemployee.example/oa/pilot-scope"
+OA-071,Sprint Planning Sprint 4,Aufgabe,Erledigt,Lena,Orga,2026-11-16,,Mittel,,OA Sprint 4,2026-11-12,2026-11-16,Fertig,,orga;meeting,Lena Brandt,
+OA-064,Security-Review durch externen Dienstleister,Aufgabe,Verworfen,Sven,Betrieb,2026-11-16,,Mittel,,,2026-11-09,,Wird nicht umgesetzt,,datenschutz,Sven Ott,"16.11.2026 15:45 Sven Ott:
+Für den Pilot nicht nötig, interne Prüfung reicht (mit Lena abgestimmt). Nach dem Pilot neu bewerten."
+OA-054,Chat-Verlauf speichern ja/nein,Aufgabe,Verworfen,Sven,Betrieb,2026-11-16,In DSFA (OA-112) aufgegangen,Mittel,,,2026-11-03,,Wird nicht umgesetzt,,datenschutz,Sven Ott,"16.11.2026 15:40 Sven Ott:
+Klären wir in der Folgenabschätzung, siehe OA-112."
+OA-066,Retro Sprint 3,Aufgabe,Erledigt,Lena,Orga,2026-11-13,,Niedrig,,OA Sprint 3,2026-11-09,2026-11-13,Fertig,,orga;meeting,Lena Brandt,
+OA-065,Sprint Review Sprint 3 vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-11-13,,Mittel,,OA Sprint 3,2026-11-09,2026-11-13,Fertig,,orga;meeting,Lena Brandt,
+OA-061,Hinweis „Ich bin ein KI-Agent“ in der ersten Nachricht,Story,Erledigt,Max,Erlebnis,2026-11-13,,Mittel,1,OA Sprint 3,2026-11-06,2026-11-13,Fertig,,design,Lena Brandt,
+OA-059,Backup-Konzept,Technisch,Erledigt,Sven,Betrieb,2026-11-13,,Mittel,2,OA Sprint 3,2026-11-05,2026-11-13,Fertig,,tech,Sven Ott,
+OA-051,Spike: Eval-Methode – wie messen wir „ohne Rückfrage“?,Spike,Erledigt,Aylin,Qualität,2026-11-13,,Hoch,3,OA Sprint 3,2026-11-02,2026-11-13,Fertig,,eval,Aylin Demir,"13.11.2026 15:30 Aylin Demir:
+Definition: Eine Frage gilt als „ohne Rückfrage beantwortet“, wenn die Antwort richtig und so vollständig ist, dass die Person nicht mehr bei der Personalabteilung nachfragen müsste. Ein Verweis an die Personalabteilung zählt als Rückfrage. Jede Antwort bewerten zwei Personen unabhängig.
+Details: https://wiki.neoemployee.example/oa/eval/methode"
+OA-067,Feedback-Weg klären: wohin gehen Fragen und Feedback?,Aufgabe,Erledigt,Lena,Einführung,2026-11-12,,Mittel,,OA Sprint 3,2026-11-10,2026-11-12,Fertig,,nordwerk,Lena Brandt,"12.11.2026 15:05 Lena Brandt:
+Jour fixe 12.11.: Fragen und Feedback der Nutzer gehen an das Sammelpostfach der Personalabteilung, onboarding@nordwerk.example."
+OA-063,Kostenabschätzung Betrieb Pilot,Aufgabe,Erledigt,Sven,Betrieb,2026-11-12,,Mittel,,OA Sprint 3,2026-11-06,2026-11-12,Fertig,,orga,Sven Ott,
+OA-060,Datenschutzhinweis im Chat anzeigen,Story,Erledigt,Max,Erlebnis,2026-11-12,,Mittel,2,OA Sprint 3,2026-11-05,2026-11-12,Fertig,,datenschutz;design,Sven Ott,
+OA-055,Begrüßungstext: erste Ideen,Aufgabe,Erledigt,Max,Erlebnis,2026-11-12,,Mittel,1,OA Sprint 3,2026-11-03,2026-11-12,Fertig,,design,Max Huber,
+OA-070,Tech-Debt: Abhängigkeiten aktualisieren,Technisch,Offen,Tom,Betrieb,2026-11-11,,Niedrig,2,,2026-11-11,,,,tech-debt,Tom Reiter,
+OA-069,Kalender-Integration?,Story,Offen,,,2026-11-11,,Niedrig,,,2026-11-11,,,,,Max Huber,
+OA-062,Tech-Debt: Konfiguration aus dem Code lösen,Technisch,Erledigt,Tom,Anbindung,2026-11-11,,Niedrig,2,OA Sprint 3,2026-11-06,2026-11-11,Fertig,,tech-debt,Tom Reiter,
+OA-039,Agent beantwortet Fragen zur Probezeit,Story,Erledigt,Aylin,Antworten,2026-11-11,,Mittel,3,OA Sprint 3,2026-10-20,2026-11-11,Fertig,,nordwerk,Lena Brandt,
+OA-068,Agent auf Englisch,Story,Offen,,Antworten,2026-11-10,Nach dem Pilot,Niedrig,,,2026-11-10,,,,später,Aylin Demir,
+OA-057,Rate-Limiting für die Schnittstelle,Technisch,Erledigt,Tom,Betrieb,2026-11-10,,Mittel,2,OA Sprint 3,2026-11-04,2026-11-10,Fertig,,tech,Tom Reiter,
+OA-047,Fehler: Agent erfindet Ansprechpersonen,Fehler,Erledigt,Aylin,Antworten,2026-11-10,,Höchste,3,OA Sprint 3,2026-10-30,2026-11-10,Fertig,,prototyp,Lena Brandt,"10.11.2026 16:00 Aylin Demir:
+Agent nennt jetzt nur noch allgemein die Personalabteilung. Konkrete Personen erst mit Daten aus dem HR-System (kommt mit dem Pilot-Scope)."
+OA-058,Fehler: Umlaute kaputt beim Export ins Wiki (Ã¼ statt ü),Fehler,Erledigt,Tom,Betrieb,2026-11-06,,Niedrig,1,OA Sprint 3,2026-11-05,2026-11-06,Fertig,,tech,Max Huber,"06.11.2026 08:30 Tom Reiter:
+Encoding im Export-Skript auf UTF-8 gesetzt. Alte Seiten bitte manuell prÃ¼fen."
+OA-049,Antwortlänge begrenzen,Story,Erledigt,Aylin,Erlebnis,2026-11-06,,Mittel,2,OA Sprint 3,2026-10-30,2026-11-06,Fertig,,prototyp,Lena Brandt,
+OA-036,Rechtekonzept: wer sieht was,Aufgabe,Erledigt,Sven,Betrieb,2026-11-06,,Mittel,3,OA Sprint 2; OA Sprint 3,2026-10-19,2026-11-06,Fertig,,datenschutz,Sven Ott,
+OA-052,Spike: Mehrsprachigkeit (Englisch),Spike,Erledigt,Aylin,Antworten,2026-11-05,,Niedrig,2,OA Sprint 3,2026-11-02,2026-11-05,Fertig,,,Aylin Demir,"05.11.2026 12:12 Aylin Demir:
+Ergebnis: Pilot nur auf Deutsch. Englisch frühestens nach dem Pilot."
+OA-040,Probezeit-Regeln im Tarifvertrag prüfen,Unteraufgabe,Erledigt,Lena,Antworten,2026-11-05,,Mittel,,OA Sprint 3,2026-10-21,2026-11-05,Fertig,OA-039,nordwerk,Lena Brandt,
+OA-016,AV-Vertrag mit Nordwerk vorbereiten,Aufgabe,Erledigt,Sven,Betrieb,2026-11-05,,Hoch,2,OA Sprint 1; OA Sprint 2; OA Sprint 3,2026-10-07,2026-11-05,Fertig,,datenschutz;nordwerk,Sven Ott,"20.10.2026 13:15 Sven Ott:
+Entwurf an Jana geschickt, sie gibt ihn an die Rechtsabteilung.
+
+05.11.2026 10:02 Sven Ott:
+Unterschrieben zurück. Liegt in der Ablage."
+OA-037,Agent beantwortet Fragen zur Krankmeldung,Story,Erledigt,Aylin,Antworten,2026-11-04,,Hoch,3,OA Sprint 2; OA Sprint 3,2026-10-20,2026-11-04,Fertig,,nordwerk,Lena Brandt,
+OA-046,Feedback aus der Demo am 29.10. sammeln,Aufgabe,Erledigt,Lena,Discovery,2026-11-03,,Mittel,,OA Sprint 2; OA Sprint 3,2026-10-29,2026-11-03,Fertig,,nordwerk,Lena Brandt,"30.10.2026 09:02 Lena Brandt:
+Mail von Jana:
+
+-----Ursprüngliche Nachricht-----
+Von: Wolff, Jana <jana.wolff@nordwerk.example>
+Gesendet: Freitag, 30. Oktober 2026 08:41
+An: Brandt, Lena <lena.brandt@neoemployee.example>
+Betreff: AW: Demo gestern
+
+Hallo Lena,
+
+danke für die Demo, das war wirklich gut. Zwei Sachen aus meinem Team: Die Antworten sind teilweise sehr lang, und bei der Frage nach Ansprechpartnern hat der Agent einen Namen genannt, den es bei uns gar nicht gibt. Das darf im Pilot nicht passieren.
+
+Viele Grüße
+Jana
+
+03.11.2026 14:25 Lena Brandt:
+Daraus OA-047 und OA-049 angelegt."
+OA-050,Sprint Planning Sprint 3,Aufgabe,Erledigt,Lena,Orga,2026-11-02,,Mittel,,OA Sprint 3,2026-10-30,2026-11-02,Fertig,,orga;meeting,Lena Brandt,
+OA-041,Tonalität: Anrede du oder Sie?,Aufgabe,Offen,Max,Erlebnis,2026-11-02,Mit Nordwerk klären,Mittel,,,2026-10-21,,,,design,Max Huber,"02.11.2026 11:03 Max Huber:
+Prototyp siezt erst mal. Final mit Jana klären, @Lena nimmst du das mit?"
+OA-048,Agent erfindet Namen bei Ansprechpartnern,Fehler,Verworfen,Max,Antworten,2026-10-30,Duplikat von OA-047,Mittel,,,2026-10-30,,Duplikat,,,Max Huber,
+OA-044,Retro Sprint 2,Aufgabe,Erledigt,Lena,Orga,2026-10-30,,Niedrig,,OA Sprint 2,2026-10-26,2026-10-30,Fertig,,orga;meeting,Lena Brandt,
+OA-043,Sprint Review Sprint 2 vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-10-30,,Mittel,,OA Sprint 2,2026-10-26,2026-10-30,Fertig,,orga;meeting,Lena Brandt,
+OA-035,Logging-Konzept,Technisch,Erledigt,Sven,Betrieb,2026-10-30,,Mittel,3,OA Sprint 2,2026-10-19,2026-10-30,Fertig,,tech;datenschutz,Sven Ott,
+OA-032,Glossar: Begriffe der Personalabteilung sammeln,Aufgabe,Erledigt,Max,Discovery,2026-10-30,,Mittel,2,OA Sprint 2,2026-10-15,2026-10-30,Fertig,,discovery,Max Huber,
+OA-027,Spike: Intranet Nordwerk – Export oder Crawler?,Spike,Erledigt,Tom,Anbindung,2026-10-30,,Hoch,3,OA Sprint 2,2026-10-12,2026-10-30,Fertig,,tech;intranet,Tom Reiter,"20.10.2026 08:55 Tom Reiter:
+Crawler laut Nordwerk-IT nicht erlaubt (Sicherheitsrichtlinie).
+
+30.10.2026 15:10 Tom Reiter:
+Ergebnis: Export der Seiten (HTML oder PDF) durch die Nordwerk-IT. Jana stößt das an. Folge-Story kommt in den Pilot-Scope."
+OA-042,Demo Prototyp bei Nordwerk (29.10.),Aufgabe,Erledigt,Lena,Orga,2026-10-29,,Hoch,,OA Sprint 2,2026-10-22,2026-10-29,Fertig,,orga;nordwerk;meeting,Lena Brandt,
+OA-025,Logo und Farben Nordwerk einbinden,Story,Erledigt,Max,Erlebnis,2026-10-28,,Niedrig,2,OA Sprint 2,2026-10-12,2026-10-28,Fertig,,design,Max Huber,
+OA-023,Chat-Oberfläche: erster Entwurf,Story,Erledigt,Max,Erlebnis,2026-10-27,,Mittel,5,OA Sprint 2,2026-10-09,2026-10-27,Fertig,,prototyp;design,Max Huber,
+OA-026,Spike: Schnittstelle HR-System Nordwerk prüfen,Spike,Erledigt,Tom,Anbindung,2026-10-23,,Hoch,3,OA Sprint 2,2026-10-12,2026-10-23,Fertig,,tech;hr-system,Tom Reiter,"23.10.2026 12:40 Tom Reiter:
+Lesende Schnittstelle vorhanden. Doku bei Nordwerk-IT angefragt. Testsystem mit Testdaten ist möglich, Echtdaten erst nach Freigabe."
+OA-022,Erste 20 Testfragen intern durchspielen,Aufgabe,Erledigt,Aylin,Qualität,2026-10-23,,Mittel,2,OA Sprint 2,2026-10-09,2026-10-23,Fertig,,prototyp;eval,Aylin Demir,
+OA-020,Prompt-Grundgerüst und Tonalität,Story,Erledigt,Aylin,Antworten,2026-10-23,,Mittel,3,OA Sprint 2,2026-10-08,2026-10-23,Fertig,,prototyp,Aylin Demir,
+OA-004,Fragen-Sammlung: typische Fragen neuer Mitarbeitender,Aufgabe,Erledigt,Max,Discovery,2026-10-23,,Hoch,3,OA Sprint 1; OA Sprint 2,2026-10-01,2026-10-23,Fertig,,discovery;eval,Max Huber,"14.10.2026 10:05 Max Huber:
+Jana schickt die Fragen aus dem Postfach vom letzten Jahrgang, anonymisiert. Kommt nächste Woche.
+
+23.10.2026 16:44 Max Huber:
+Rohfassung im Wiki, ca. 200 Fragen, viele doppelt. Für die Eval muss das noch bereinigt werden (-> Aylin)."
+OA-033,Testdaten: fiktive Mitarbeitende anlegen,Technisch,Erledigt,Tom,Anbindung,2026-10-22,,Mittel,2,OA Sprint 2,2026-10-16,2026-10-22,Fertig,,tech,Tom Reiter,
+OA-013,Journey: die ersten vier Wochen bei Nordwerk,Aufgabe,Erledigt,Max,Discovery,2026-10-22,,Mittel,3,OA Sprint 1; OA Sprint 2,2026-10-06,2026-10-22,Fertig,,discovery,Max Huber,"22.10.2026 14:30 Max Huber:
+Journey im Wiki: https://wiki.neoemployee.example/oa/journey
+Auffällig: Viele Fragen kommen schon VOR dem ersten Tag (Anfahrt, was mitbringen, Kleidung in der Produktion). @Lena Thema für Nordwerk?"
+OA-019,Prototyp: einfacher Chat mit festen Antworten,Story,Erledigt,Aylin,Antworten,2026-10-21,,Mittel,5,OA Sprint 1; OA Sprint 2,2026-10-08,2026-10-21,Fertig,,prototyp,Aylin Demir,
+OA-014,Datenschutz-Erstbewertung,Aufgabe,Erledigt,Sven,Betrieb,2026-10-21,,Hoch,3,OA Sprint 1; OA Sprint 2,2026-10-06,2026-10-21,Fertig,,datenschutz,Sven Ott,"21.10.2026 09:48 Sven Ott:
+Ergebnis: Datenschutz-Folgenabschätzung nötig (Beschäftigtendaten, neue Technologie). Vorlage im Wiki, Entwurf folgt mit dem Pilot-Scope."
+OA-031,Fehler: Chat lädt nicht in älterem Browser,Fehler,Erledigt,Max,Erlebnis,2026-10-20,,Mittel,1,OA Sprint 2,2026-10-15,2026-10-20,Fertig,,prototyp,Max Huber,"15.10.2026 16:20 Max Huber:
+Nur auf den Nordwerk-Standardrechnern (alte Browserversion). @Tom kannst du schauen?
+
+20.10.2026 09:05 Tom Reiter:
+Kompatibilitätsschicht eingebaut, läuft jetzt."
+OA-012,Personas neue Mitarbeitende,Aufgabe,Erledigt,Max,Discovery,2026-10-20,,Mittel,3,OA Sprint 1; OA Sprint 2,2026-10-06,2026-10-20,Fertig,,discovery,Max Huber,
+OA-034,Sprint Planning Sprint 2,Aufgabe,Erledigt,Lena,Orga,2026-10-19,,Mittel,,OA Sprint 2,2026-10-16,2026-10-19,Fertig,,orga;meeting,Lena Brandt,
+OA-029,Retro Sprint 1,Aufgabe,Erledigt,Lena,Orga,2026-10-16,,Niedrig,,OA Sprint 1,2026-10-13,2026-10-16,Fertig,,orga;meeting,Lena Brandt,
+OA-028,Sprint Review Sprint 1 vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-10-16,,Mittel,,OA Sprint 1,2026-10-13,2026-10-16,Fertig,,orga;meeting,Lena Brandt,
+OA-017,Hosting-Umgebung in der EU bereitstellen,Technisch,Erledigt,Sven,Betrieb,2026-10-16,,Mittel,5,OA Sprint 1,2026-10-07,2026-10-16,Fertig,,tech,Sven Ott,
+OA-003,Interviews Personalabteilung Nordwerk (5 Gespräche),Aufgabe,Erledigt,Lena,Discovery,2026-10-16,,Hoch,5,OA Sprint 1,2026-10-01,2026-10-16,Fertig,,discovery;nordwerk,Lena Brandt,"09.10.2026 17:02 Lena Brandt:
+3 von 5 Gesprächen durch. Notizen im Wiki. Kernpunkt bisher: Fast alle Fragen der Neuen landen per Mail bei der Personalabteilung, viele wiederholen sich jedes Jahr.
+
+16.10.2026 11:20 Lena Brandt:
+Alle 5 durch. @Max bitte für die Personas nutzen."
+OA-030,Thema Barrierefreiheit,Story,Offen,,Erlebnis,2026-10-14,,Niedrig,,,2026-10-14,,,,,Max Huber,
+OA-006,Spike: Sprachmodell und Hosting in der EU,Spike,Erledigt,Aylin,Qualität,2026-10-14,,Hoch,3,OA Sprint 1,2026-10-02,2026-10-14,Fertig,,tech,Aylin Demir,
+OA-021,Stakeholder-Map Nordwerk,Aufgabe,Erledigt,Lena,Discovery,2026-10-13,,Niedrig,1,OA Sprint 1,2026-10-08,2026-10-13,Fertig,,discovery,Lena Brandt,
+OA-009,CI-Pipeline aufsetzen,Technisch,Erledigt,Tom,Betrieb,2026-10-12,,Mittel,3,OA Sprint 1,2026-10-05,2026-10-12,Fertig,,tech,Tom Reiter,
+OA-018,Angebot Pilotphase an Nordwerk,Aufgabe,Erledigt,Lena,Orga,2026-10-09,,Hoch,,OA Sprint 1,2026-10-07,2026-10-09,Fertig,,orga;nordwerk,Lena Brandt,
+OA-005,Spike: Architektur Agent und Anbindungen,Spike,Erledigt,Tom,Anbindung,2026-10-09,,Hoch,3,OA Sprint 1,2026-10-02,2026-10-09,Fertig,,tech,Tom Reiter,"09.10.2026 15:12 Tom Reiter:
+Ergebnis im Wiki: https://wiki.neoemployee.example/oa/architektur
+Kurz: Agent + Wissensbasis (Dokumente, später Intranet) + lesender Zugriff aufs HR-System. Kein Schreiben in Nordwerk-Systeme."
+OA-015,"Jour fixe mit Jana einrichten (Do 14 Uhr, alle zwei Wochen)",Aufgabe,Erledigt,Lena,Orga,2026-10-08,,Niedrig,,OA Sprint 1,2026-10-07,2026-10-08,Fertig,,orga;meeting,Lena Brandt,
+OA-008,Entwicklungsumgebung einrichten,Technisch,Erledigt,Tom,Anbindung,2026-10-07,,Mittel,2,OA Sprint 1,2026-10-05,2026-10-07,Fertig,,tech,Tom Reiter,
+OA-001,Kickoff mit Nordwerk vorbereiten,Aufgabe,Erledigt,Lena,Orga,2026-10-07,,Hoch,,OA Sprint 1,2026-10-01,2026-10-07,Fertig,,orga;nordwerk,Lena Brandt,"02.10.2026 09:31 Lena Brandt:
+Termin steht: Mi 07.10., 10 Uhr bei Nordwerk vor Ort. Agenda im Wiki: https://wiki.neoemployee.example/oa/kickoff"
+OA-011,Sprint Planning Sprint 1,Aufgabe,Erledigt,Lena,Orga,2026-10-05,,Mittel,,OA Sprint 1,2026-10-05,2026-10-05,Fertig,,orga;meeting,Lena Brandt,
+OA-010,Wiki-Bereich Onboarding-Agent anlegen,Aufgabe,Erledigt,Lena,Orga,2026-10-05,,Niedrig,,OA Sprint 1,2026-10-05,2026-10-05,Fertig,,orga,Lena Brandt,
+OA-007,Repository und Projektstruktur anlegen,Technisch,Erledigt,Tom,Anbindung,2026-10-05,,Mittel,1,OA Sprint 1,2026-10-05,2026-10-05,Fertig,,tech,Tom Reiter,
+OA-002,Kickoff vorbereiten,Aufgabe,Verworfen,Lena,Orga,2026-10-01,Duplikat von OA-001,Mittel,,,2026-10-01,,Duplikat,,orga,Max Huber,
