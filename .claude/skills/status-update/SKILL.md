@@ -50,7 +50,7 @@ Jeder Prüfagent antwortet mit **bestanden** oder **nicht bestanden** und einer 
 - Gib den Prüfagenten nur die genannten Inhalte: im Prompt oder als Kopie in einem eigenen Ordner außerhalb des Projekts, den sie allein lesen. Sag ihnen das heutige Datum.
 - Ist etwas nicht bestanden: überarbeite den Entwurf und starte **neue** Prüfagenten, damit sie frisch lesen. Hinweise bei „bestanden“ kannst du übernehmen, musst aber nicht. Jede inhaltliche Änderung braucht eine neue Runde, auch nach „bestanden“.
 - **Belege gehen vor.** Wünscht sich ein Prüfagent etwas, das nicht in den Daten steht (eine Frist, einen Zugang, einen Grund), erfinde es nicht. Schreib, dass es offen ist, oder nimm es als Frage in den internen Teil.
-- Höchstens drei Runden. Danach darfst du nur noch streichen oder abschwächen. Meldet ein Prüfagent in der letzten Runde, dass etwas fehlt, das so im Material steht, nimm es auf und vermerke es im Prüfprotokoll als „nach Runde 3 ergänzt, ungeprüft“. Besteht der Entwurf nicht, zeig ihn trotzdem und nenne, was offen ist.
+- **Nach der dritten Runde hörst du auf.** Keine weiteren Änderungen, keine weiteren Prüfagenten, auch nicht im Zweifel. Zeig den Entwurf so, wie er nach Runde 3 ist, und schreib ins Prüfprotokoll, was die letzte Runde noch gefunden hat. Das entscheidet der Mensch.
 - Halte die Runden im internen Teil fest: `Prüfprotokoll: Runde 1: … / Runde 2: …`
 
 ## Fertig, wenn

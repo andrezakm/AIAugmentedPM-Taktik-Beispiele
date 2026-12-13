@@ -14,6 +14,6 @@ Drei Listen: entschieden, zu tun, offen. Jede Aufgabe mit Person und Datum. Kein
 Erst sammeln, dann streng prüfen, erst dann schreiben. Der Prüfschritt ist der wertvollste: Er findet die Aufgaben ohne Datum und die „machen wir mal“-Sätze, aus denen sonst nie etwas wird.
 
 **Und dann prüfen lassen: Looping.**
-Zwei Prüfagenten lesen Transkript und Entwurf: Einer sucht, was fehlt, einer sucht, was so nicht gesagt wurde. Der Skill überarbeitet, bis beide nichts mehr finden. So loopt ein Skill, und ihr könnt in der Datei nachlesen, wie das geht. Die Prüfkriterien sind Beispiele, nicht vollständig. Ergänzt sie um das, worauf es euch ankommt.
+Zwei Prüfagenten lesen Transkript und Entwurf: Einer sucht, was fehlt, einer sucht, was so nicht gesagt wurde. Der Skill überarbeitet, bis beide nichts mehr finden, höchstens drei Runden lang. So loopt ein Skill, und ihr könnt in der Datei nachlesen, wie das geht. Die Prüfkriterien sind Beispiele, nicht vollständig. Ergänzt sie um das, worauf es euch ankommt.
 
 **Ausprobieren:** `/meeting-nachbereitung input/meetings/2026-12-10-abstimmung-nordwerk.md`. Schau dir danach `output/entscheidungslog.md` an.

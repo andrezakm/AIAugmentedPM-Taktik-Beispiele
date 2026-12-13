@@ -13,6 +13,6 @@ Höchstens fünf Punkte. Jeder sagt, was sich für die Nutzer ändert, nicht was
 Erst filtern, dann übersetzen, dann bündeln. Wer gleich schreibt, bekommt eine umformulierte Ticketliste. Der Übersetzungsschritt ist der Kern: aus „Agent nennt Ansprechperson pro Thema“ wird „Sie erfahren direkt, wen Sie fragen können“.
 
 **Und dann prüfen lassen: Looping.**
-Zwei Prüfagenten prüfen den Entwurf: Einer sucht zu jedem Punkt das Ticket, eine liest ihn als neue Mitarbeiterin ohne Technikwissen. Der Skill überarbeitet, bis beide zufrieden sind. So loopt ein Skill, und ihr könnt in der Datei nachlesen, wie das geht. Die Prüfkriterien sind Beispiele, nicht vollständig. Ergänzt sie um das, worauf es euch ankommt.
+Zwei Prüfagenten prüfen den Entwurf: Einer sucht zu jedem Punkt das Ticket, eine liest ihn als neue Mitarbeiterin ohne Technikwissen. Der Skill überarbeitet, bis beide zufrieden sind, höchstens drei Runden lang. So loopt ein Skill, und ihr könnt in der Datei nachlesen, wie das geht. Die Prüfkriterien sind Beispiele, nicht vollständig. Ergänzt sie um das, worauf es euch ankommt.
 
 **Ausprobieren:** `/release-notes seit 2026-12-01`. Dann ändere in `empfaenger.md`, für wen die Notes sind, etwa nur für die Personalabteilung, und vergleiche.
